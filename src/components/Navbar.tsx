@@ -51,8 +51,10 @@ const Navbar = () => {
           >
             Testimonials
           </button>
-          <Button variant="sage" size="lg" onClick={() => scrollTo("contact")}>
-            Book Appointment
+          <Button asChild variant="sage" size="lg">
+            <a href="https://app.acuityscheduling.com/schedule/43920a3f" target="_blank" rel="noopener noreferrer">
+              Book Appointment
+            </a>
           </Button>
         </div>
 
@@ -83,8 +85,10 @@ const Navbar = () => {
           >
             Testimonials
           </button>
-          <Button variant="sage" onClick={() => scrollTo("contact")}>
-            Book Appointment
+          <Button asChild variant="sage">
+            <a href="https://app.acuityscheduling.com/schedule/43920a3f" target="_blank" rel="noopener noreferrer" onClick={() => setIsOpen(false)}>
+              Book Appointment
+            </a>
           </Button>
           <a
             href="https://www.instagram.com/morphhaus_au/"
